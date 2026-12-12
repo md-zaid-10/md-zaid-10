@@ -4,6 +4,7 @@
 </p>
 
 <p align="center">
+  <a href="https://md-zaid-10.github.io/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/mohammedzaid-bhatti/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/md-zaid-10"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:mdzaid.de.123@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
@@ -20,6 +21,7 @@
 - 🛠️ I like taking models from a notebook to a deployed, tested, reproducible service
 - 📄 Published: *Deep Learning for Financial Sentiment: An LSTM Approach to News Analysis* (IJIRT, 2025)
 - 🌍 Languages: English (C1) · German (A2) · Hindi · Gujarati
+- 🌐 Portfolio: **[md-zaid-10.github.io](https://md-zaid-10.github.io/)**
 - 💼 Open to **AI/ML internships and working student roles** in Germany
 
 ---
