@@ -19,7 +19,7 @@
 - 🧠 B.Tech in Computer Science & Engineering (AI) from Parul University, India
 - 🤖 Focused on **LLM applications, RAG, AI agents, machine learning and MLOps**
 - 🛠️ I like taking models from a notebook to a deployed, tested, reproducible service
-- 📄 Published: *Deep Learning for Financial Sentiment: An LSTM Approach to News Analysis* (IJIRT, 2025)
+- 📄 Published: [*Deep Learning for Financial Sentiment: An LSTM Approach to News Analysis*](https://ijirt.org/article?manuscript=173570) (IJIRT, 2025)
 - 🌍 Languages: English (C1) · German (A2) · Hindi · Gujarati
 - 🌐 Portfolio: **[md-zaid-10.github.io](https://md-zaid-10.github.io/)**
 - 💼 Open to **AI/ML internships and working student roles** in Germany
