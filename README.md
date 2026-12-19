@@ -33,6 +33,7 @@
 | [Agentic Search Engine](https://github.com/md-zaid-10/Agentic-Search-Engine) | LLM agent that decides when to search Wikipedia, ArXiv or a custom RAG retriever to answer questions | LangChain agents & tools, Groq, FAISS, Hugging Face embeddings |
 | [Conversational RAG Assistant](https://github.com/md-zaid-10/Conversational-RAG-Assisstant) | Chat with your PDFs and ask follow-up questions that remember context | LangChain history-aware retrieval, Groq, Hugging Face embeddings |
 | [MLOps Pipeline with DVC & MLflow](https://github.com/md-zaid-10/ML-Pipeline-with-DVC-MLFlow-DagsHub) | Reproducible preprocess → train → evaluate pipeline for diabetes prediction, with versioned data and tracked experiments | DVC, MLflow, DagsHub, scikit-learn (Random Forest + GridSearchCV) |
+| [Enterprise Airflow & Postgres ETL](https://github.com/md-zaid-10/Apache-Airflow-ETL-with-PostgreSQL) | Daily ETL pipeline that pulls NASA's Astronomy Picture of the Day API, transforms the response and loads it into PostgreSQL | Apache Airflow 3, PostgreSQL, Docker, Astro CLI, Python |
 | [HamletGPT – Next Word Prediction](https://github.com/md-zaid-10/HamletGPT-Next-Word-Prediction) | LSTM language model trained on Shakespeare's *Hamlet* to predict the next word | TensorFlow/Keras, NLP, Streamlit |
 | [ANN Churn Classifier](https://github.com/md-zaid-10/ANN-Churn-Classifier) | Predicts customer churn with an artificial neural network, deployed as a web app | TensorFlow/Keras, scikit-learn, Streamlit |
 
